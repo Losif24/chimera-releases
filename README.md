@@ -11,89 +11,67 @@
 </p>
 
 <h3 align="center">
-  <a href="https://github.com/Losif24/chimera-releases/releases/latest">⬇️ Descargar para Windows</a>
+  <a href="https://github.com/Losif24/chimera-releases/releases/latest">Descargar para Windows</a>
 </h3>
 
-Chimera es un entorno de escritorio para entender y mantener proyectos de software. Indexa el código, muestra cómo se relacionan sus archivos y te permite editarlo con esa información siempre a mano, para saber qué afecta a qué antes de tocar nada.
+Chimera junta en un solo programa lo que usas a diario con código: un editor que conoce tu proyecto, un mapa de cómo encaja todo, tus bases de datos, R y una terminal. Antes de tocar un archivo sabes qué depende de él.
 
-## Aplicaciones
+## Qué trae
 
-| Aplicación | Descripción |
+| App | Para qué |
 |---|---|
-| **Launcher** | El punto de partida. Desde aquí abres las demás aplicaciones, gestionas tus proyectos y sus archivos, y recibes las actualizaciones. |
-| **CODE** | Editor de código con los colores de un IDE: git en el margen, plegado de bloques, varios cursores, búsqueda y reemplazo en todo el proyecto, terminal integrada y un depurador de Python que explica cada error. |
-| **ANÁLISIS** | Grafo interactivo de dependencias. Muestra las capas del proyecto, los ciclos, el impacto de cada cambio y el riesgo de cada archivo. |
-
-## Visualización
+| **CODE** | Editor con git en el margen, búsqueda y reemplazo en todo el proyecto, compilar y saltar al error. Ejecuta tu Python y, si falla, te dice por qué. |
+| **ANÁLISIS** | El mapa del proyecto: capas, ciclos y qué se rompe si cambias un archivo. |
+| **DB** | SQLite, PostgreSQL y MySQL. Ves el SQL antes de guardar cada cambio. |
+| **R** | R ya viene dentro. Scripts por partes, tablas y gráficas al lado. |
+| **TERMINAL** | Varias pestañas, completa rutas y recuerda tus carpetas y comandos. |
+| **Launcher** | Abre todo lo anterior, guarda tus proyectos y se actualiza solo. |
 
 <table>
   <tr>
-    <td width="50%"><img src="escaparate/code.png" alt="CODE · editor con git, plegado y esquema"><p align="center"><sub><b>CODE · editor con git, plegado y esquema</b></sub></p></td>
-    <td width="50%"><img src="escaparate/dividido.png" alt="CODE · dos archivos a la vez y selección en columna"><p align="center"><sub><b>CODE · dos archivos a la vez y selección en columna</b></sub></p></td>
+    <td width="50%"><img src="escaparate/code.png" alt="CODE · git en el margen, esquema y plegado"><p align="center"><sub><b>CODE · git en el margen, esquema y plegado</b></sub></p></td>
+    <td width="50%"><img src="escaparate/analisis.png" alt="ANÁLISIS · cómo encaja el proyecto"><p align="center"><sub><b>ANÁLISIS · cómo encaja el proyecto</b></sub></p></td>
   </tr>
   <tr>
-    <td width="50%"><img src="escaparate/avisos.png" alt="CODE · avisa al escribir si rompes una regla del proyecto"><p align="center"><sub><b>CODE · avisa al escribir si rompes una regla del proyecto</b></sub></p></td>
-    <td width="50%"><img src="escaparate/historia.png" alt="CODE · la historia de cada archivo y qué cambió en cada commit"><p align="center"><sub><b>CODE · la historia de cada archivo y qué cambió en cada commit</b></sub></p></td>
+    <td width="50%"><img src="escaparate/db.png" alt="DB · tablas y consultas"><p align="center"><sub><b>DB · tablas y consultas</b></sub></p></td>
+    <td width="50%"><img src="escaparate/r.png" alt="R · script, consola y gráfica"><p align="center"><sub><b>R · script, consola y gráfica</b></sub></p></td>
   </tr>
   <tr>
-    <td width="50%"><img src="escaparate/compilar.png" alt="CODE · compilar cualquier proyecto y saltar a cada error"><p align="center"><sub><b>CODE · compilar cualquier proyecto y saltar a cada error</b></sub></p></td>
-    <td width="50%"><img src="escaparate/depurar.png" alt="CODE · ejecutar y depurar Python"><p align="center"><sub><b>CODE · ejecutar y depurar Python</b></sub></p></td>
+    <td width="50%"><img src="escaparate/terminal.png" alt="TERMINAL · tu shell, con pestañas"><p align="center"><sub><b>TERMINAL · tu shell, con pestañas</b></sub></p></td>
+    <td width="50%"><img src="escaparate/depurar.png" alt="CODE · Python que explica dónde falló"><p align="center"><sub><b>CODE · Python que explica dónde falló</b></sub></p></td>
   </tr>
   <tr>
-    <td width="50%"><img src="escaparate/reemplazar.png" alt="CODE · buscar y reemplazar en todo el proyecto"><p align="center"><sub><b>CODE · buscar y reemplazar en todo el proyecto</b></sub></p></td>
-    <td width="50%"><img src="escaparate/analisis.png" alt="ANÁLISIS · grafo de dependencias"><p align="center"><sub><b>ANÁLISIS · grafo de dependencias</b></sub></p></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="escaparate/capas.png" alt="ANÁLISIS · capas del proyecto: en rojo, lo que va contra la arquitectura"><p align="center"><sub><b>ANÁLISIS · capas del proyecto: en rojo, lo que va contra la arquitectura</b></sub></p></td>
+    <td width="50%"><img src="escaparate/historia.png" alt="CODE · la historia de cada archivo"><p align="center"><sub><b>CODE · la historia de cada archivo</b></sub></p></td>
     <td width="50%"><img src="escaparate/impacto.png" alt="ANÁLISIS · qué se rompe si tocas un archivo"><p align="center"><sub><b>ANÁLISIS · qué se rompe si tocas un archivo</b></sub></p></td>
   </tr>
   <tr>
     <td width="50%"><img src="escaparate/launcher.png" alt="Launcher"><p align="center"><sub><b>Launcher</b></sub></p></td>
-    <td width="50%"><img src="escaparate/novedades.png" alt="Launcher · actualizaciones verificadas y vuelta a una versión anterior"><p align="center"><sub><b>Launcher · actualizaciones verificadas y vuelta a una versión anterior</b></sub></p></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="escaparate/biblioteca.png" alt="Launcher · biblioteca de proyectos"><p align="center"><sub><b>Launcher · biblioteca de proyectos</b></sub></p></td>
-    <td width="50%"><img src="escaparate/proyecto.png" alt="Launcher · explorador de proyectos"><p align="center"><sub><b>Launcher · explorador de proyectos</b></sub></p></td>
+    <td width="50%"><img src="escaparate/novedades.png" alt="Launcher · actualizaciones verificadas"><p align="center"><sub><b>Launcher · actualizaciones verificadas</b></sub></p></td>
   </tr>
 </table>
 
-## Características
+## Instalar
 
-- **Apertura inmediata.** Con el launcher abierto, CODE se mantiene listo en segundo plano y los archivos se abren en menos de un segundo.
-- **Integración con Windows.** Comandos `ch`, `ch-code` y `ch-an` disponibles en <kbd>Win</kbd> + <kbd>R</kbd> y en la terminal, además de accesos directos en el menú contextual del Explorador.
-- **Gestión de proyectos.** Navega por los archivos de cada proyecto y renómbralos, cópialos o elimínalos sin salir del launcher.
-- **Ejecutar y depurar Python.** <kbd>F5</kbd> ejecuta el archivo con el Python que ya tienes instalado e instala las librerías que falten. Si hay un error, se pausa en la línea y explica en español qué pasó; puntos de parada, paso a paso y variables a la vista.
-- **Git y cambios grandes sin miedo.** Las líneas nuevas y cambiadas se marcan en el margen y se revierten con un clic; reemplazar en todo el proyecto enseña cada coincidencia antes de tocar nada y se puede deshacer.
-- **Editor pensado para el día a día.** Plegado de bloques, varios cursores, visor de imágenes, sangría automática, cierre de paréntesis y comillas, guías de sangría, atajos configurables y guardado automático. La terminal se abre con <kbd>Ctrl</kbd> + <kbd>Mayús</kbd> + <kbd>Ñ</kbd>.
-- **Informes exportables.** Resumen del proyecto, análisis de impacto, flujo de dependencias y un `MAPA.md` listo para incluir en el repositorio.
-- **Actualizaciones verificadas.** Cada instalador se comprueba con su huella SHA-256 y siempre es posible volver a una versión anterior.
+1. Descarga `ChimeraSetup-x.y.z.exe` desde [Releases](https://github.com/Losif24/chimera-releases/releases/latest).
+2. Ábrelo. Se instala en tu usuario, sin permisos de administrador.
+3. Listo. El launcher te avisa de cada versión nueva; cada instalador se comprueba con su huella SHA-256 y puedes volver a una anterior.
 
-## Lenguajes compatibles
+Windows 10 u 11 de 64 bits.
+
+## Desde la terminal o <kbd>Win</kbd> + <kbd>R</kbd>
+
+| Comando | Abre |
+|---|---|
+| `ch` | launcher |
+| `ch-code .` | CODE en la carpeta actual (o `ch-code archivo.py`) |
+| `ch-an MiProyecto` | ANÁLISIS de ese proyecto |
+| `ch-db` · `ch-r` · `ch-t` | DB, R y TERMINAL |
+
+## Lenguajes
 
 <p align="center"><img src="https://skillicons.dev/icons?i=cpp,py,cs,js,ts,java,kotlin,go,rust,swift,dart,php,ruby,qt&perline=14" alt="lenguajes"></p>
 <p align="center"><sub>C/C++ · Python · C# · JavaScript · TypeScript · Java · Kotlin · Go · Rust · Swift · Dart · PHP · Ruby · QML</sub></p>
 
-## Tecnologías
-
-<p align="center"><img src="https://skillicons.dev/icons?i=py,qt,windows" alt="Python, Qt y Windows"></p>
-<p align="center"><sub>Python 3.13 · QML / Qt Quick (PySide6) · Inno Setup</sub></p>
-
-## Instalación
-
-1. Descarga la última versión de `ChimeraSetup-x.y.z.exe` desde [Releases](https://github.com/Losif24/chimera-releases/releases/latest).
-2. Ejecuta el instalador. Chimera se instala para tu usuario en `%LOCALAPPDATA%\Programs\Chimera` y no requiere permisos de administrador.
-3. A partir de ese momento, el launcher te avisará de cada nueva versión y se encargará de instalarla.
-
-**Requisitos:** Windows 10 u 11 de 64 bits.
-
-## Comandos
-
-| Comando | Acción |
-|---|---|
-| `ch` | Abre el launcher |
-| `ch-code .` · `ch-code archivo.py` | Abre CODE con la carpeta actual o solo con ese archivo |
-| `ch-an .` · `ch-an MiProyecto` | Abre ANÁLISIS con ese proyecto |
-
 ---
 
-<p align="center"><sub>Las ilustraciones proceden de grabados de dominio público: «Belerofonte mata a la Quimera», de Theodoor van Thulden según Rubens (1641, Rijksmuseum), y «Belerofonte en Pegaso» (1878).<br>Desarrollado por Losif24.</sub></p>
+<p align="center"><sub>Grabados de dominio público: «Belerofonte mata a la Quimera», de Theodoor van Thulden según Rubens (1641, Rijksmuseum), y «Belerofonte en Pegaso» (1878).<br>Hecho por Losif24.</sub></p>
